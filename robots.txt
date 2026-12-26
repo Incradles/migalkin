@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /patients/
+Disallow: /tmp/
+Sitemap: http://dentaplus/sitemap.xml
